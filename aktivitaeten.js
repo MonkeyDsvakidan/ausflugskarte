@@ -48,7 +48,7 @@ window.AKTIVITAETEN = [
     parkplatz: [46.6247, 8.0185], halt: "Eigergletscher",
     kategorie: "aussicht", stunden: 3, schwierigkeit: "T1",
     saison: ALLE, regen: false,
-    beschreibung: "Mit dem Eiger Express ab Grindelwald Terminal zur Station Eigergletscher, direkt am Fuss von Eiger und Gletscher."
+    beschreibung: "Mit dem Eiger Express ab Grindelwald Terminal zur Station Eigergletscher, direkt am Fuss von Eiger und Gletscher. Von hier führt der Eiger Trail unter der Nordwand nach Alpiglen (T2, ca. 2,5 h)."
   },
   {
     name: "Bachalpsee", ort: "Grindelwald BE", lat: 46.6696, lng: 8.0210,
@@ -140,9 +140,9 @@ window.AKTIVITAETEN = [
   {
     name: "Klausenpass: Berglistüber bis Stäubifall", ort: "Linthal GL – Unterschächen UR", lat: 46.8682, lng: 8.8555,
     halt: "Linthal",
-    kategorie: "wasserfall", stunden: 5, schwierigkeit: "T1",
+    kategorie: "wasserfall", stunden: 6, schwierigkeit: "T2",
     saison: BERG, regen: false,
-    beschreibung: "Tour über den Klausenpass mit Halt beim Berglistüber-Wasserfall auf der Glarner Seite und beim Stäubifall bei Äsch auf der Urner Seite."
+    beschreibung: "Tour über den Klausenpass: Berglistüber-Wasserfall auf der Glarner Seite, vom Pass rund 1 h zum Griesslisee (Griessseeli, Bergwanderweg) und Stäubifall bei Äsch auf der Urner Seite. Passstrasse nur etwa Juni bis Oktober offen."
   },
 
   // ---------- Ostschweiz ----------
@@ -218,5 +218,168 @@ window.AKTIVITAETEN = [
     kategorie: "kultur", stunden: 1.5, schwierigkeit: null,
     saison: ALLE, regen: true,
     beschreibung: "Prunkvolle Villa mit Park im Seefeld, heute Heimatschutzzentrum mit Ausstellung. Öffnungszeiten vorher prüfen."
+  },
+
+  // ---------- Bekannte Städte und Orte ----------
+  {
+    name: "Zürich Altstadt", ort: "Zürich", lat: 47.3700, lng: 8.5440,
+    halt: "Zürich HB",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Niederdorf, Grossmünster, Fraumünster und Lindenhof, danach am Limmatquai oder am See entlang."
+  },
+  {
+    name: "Luzern Altstadt", ort: "Luzern", lat: 47.0516, lng: 8.3075,
+    halt: "Luzern",
+    kategorie: "kultur", stunden: 3.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Kapellbrücke mit Wasserturm, bemalte Altstadthäuser, Museggmauer mit Türmen und das Löwendenkmal."
+  },
+  {
+    name: "Bern Altstadt", ort: "Bern", lat: 46.9479, lng: 7.4478,
+    halt: "Bern",
+    kategorie: "kultur", stunden: 4, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "UNESCO-Altstadt mit kilometerlangen Lauben, Zytglogge, Münster und Bärenpark. Bei Regen trocken unter den Lauben."
+  },
+  {
+    name: "Basel Altstadt", ort: "Basel", lat: 47.5563, lng: 7.5925,
+    halt: "Basel SBB",
+    kategorie: "kultur", stunden: 4, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Münster mit Aussicht über den Rhein, rotes Rathaus, Fähren über den Rhein und viele Museen."
+  },
+  {
+    name: "Stiftsbezirk St. Gallen", ort: "St. Gallen", lat: 47.4228, lng: 9.3764,
+    halt: "St. Gallen",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "UNESCO-Welterbe mit Kathedrale und barocker Stiftsbibliothek, dazu die Altstadt mit Erkern."
+  },
+  {
+    name: "Schaffhausen und Munot", ort: "Schaffhausen", lat: 47.6969, lng: 8.6402,
+    halt: "Schaffhausen",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Altstadt mit bemalten Erkerhäusern und die runde Festung Munot über dem Rhein. Gut mit dem Rheinfall kombinierbar."
+  },
+  {
+    name: "Stein am Rhein", ort: "Stein am Rhein SH", lat: 47.6596, lng: 8.8591,
+    halt: "Stein am Rhein",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Kleines Städtchen mit komplett bemalten Fassaden am Rathausplatz, oben die Burg Hohenklingen."
+  },
+  {
+    name: "Rapperswil", ort: "Rapperswil-Jona SG", lat: 47.2269, lng: 8.8157,
+    halt: "Rapperswil",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Rosenstadt am Zürichsee mit Schloss, Altstadt und dem langen Holzsteg nach Hurden."
+  },
+  {
+    name: "Zug Altstadt", ort: "Zug", lat: 47.1661, lng: 8.5151,
+    halt: "Zug",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Kleine Altstadt mit Zytturm direkt am Zugersee, bekannt für den Sonnenuntergang an der Seepromenade."
+  },
+  {
+    name: "Kloster Einsiedeln", ort: "Einsiedeln SZ", lat: 47.1268, lng: 8.7523,
+    halt: "Einsiedeln",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Barocke Klosteranlage mit Schwarzer Madonna, einer der wichtigsten Wallfahrtsorte der Schweiz."
+  },
+  {
+    name: "Appenzell Dorf", ort: "Appenzell AI", lat: 47.3315, lng: 9.4076,
+    halt: "Appenzell",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Farbig bemalte Häuser rund um den Landsgemeindeplatz. Gut kombinierbar mit Ebenalp oder Hoher Kasten."
+  },
+  {
+    name: "Solothurn Altstadt", ort: "Solothurn", lat: 47.2082, lng: 7.5394,
+    halt: "Solothurn",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Barockstadt mit der St.-Ursen-Kathedrale, Brunnen und der Aare-Promenade. Alles dreht sich um die Zahl 11."
+  },
+  {
+    name: "Thun und Schloss Thun", ort: "Thun BE", lat: 46.7599, lng: 7.6297,
+    halt: "Thun",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Altstadt mit Hochtrottoirs an der Aare und das Schloss mit Museum und Aussicht auf Thunersee und Alpen."
+  },
+  {
+    name: "Murten", ort: "Murten FR", lat: 46.9279, lng: 7.1178,
+    halt: "Murten/Morat",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: false,
+    beschreibung: "Mittelalterliches Städtchen mit begehbarer Ringmauer und Blick auf den Murtensee."
+  },
+  {
+    name: "Freiburg Altstadt", ort: "Fribourg", lat: 46.8063, lng: 7.1631,
+    halt: "Fribourg/Freiburg",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Zweisprachige Stadt mit Kathedrale St. Nikolaus, Altstadt an der Saane und einer der letzten Wasserballast-Standseilbahnen."
+  },
+  {
+    name: "Gruyères", ort: "Gruyères FR", lat: 46.5845, lng: 7.0827,
+    halt: "Gruyères",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Autofreies Städtchen auf einem Hügel mit Schloss, dazu Schaukäserei und HR-Giger-Museum."
+  },
+  {
+    name: "Lausanne Altstadt", ort: "Lausanne", lat: 46.5228, lng: 6.6355,
+    halt: "Lausanne",
+    kategorie: "kultur", stunden: 4, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Steile Altstadt mit gotischer Kathedrale und Aussicht über den Genfersee, unten das Seeufer von Ouchy."
+  },
+  {
+    name: "Schloss Chillon", ort: "Veytaux VD", lat: 46.4142, lng: 6.9275,
+    halt: "Veytaux-Chillon",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Wasserschloss auf einem Felsen im Genfersee bei Montreux, innen fast komplett begehbar."
+  },
+  {
+    name: "Chur Altstadt", ort: "Chur GR", lat: 46.8481, lng: 9.5328,
+    halt: "Chur",
+    kategorie: "kultur", stunden: 2.5, schwierigkeit: null,
+    saison: ALLE, regen: true,
+    beschreibung: "Älteste Stadt der Schweiz mit verwinkelter Altstadt, Kathedrale und Brambrüesch-Bahn direkt ab der Stadt."
+  },
+  {
+    name: "Zermatt", ort: "Zermatt VS", lat: 46.0246, lng: 7.7481,
+    parkplatz: [46.0682, 7.7773], halt: "Zermatt",
+    kategorie: "aussicht", stunden: 6, schwierigkeit: "T1",
+    saison: ALLE, regen: false,
+    beschreibung: "Autofreies Bergdorf unter dem Matterhorn. Auto in Täsch lassen, mit dem Zug hoch. Eher fürs Wochenende."
+  },
+  {
+    name: "Bellinzona Burgen", ort: "Bellinzona TI", lat: 46.1929, lng: 9.0217,
+    halt: "Bellinzona",
+    kategorie: "kultur", stunden: 3, schwierigkeit: null,
+    saison: ALLE, regen: false,
+    beschreibung: "Drei mittelalterliche Burgen (UNESCO-Welterbe), Castelgrande direkt mit Lift ab der Altstadt."
+  },
+  {
+    name: "Lugano", ort: "Lugano TI", lat: 46.0036, lng: 8.9516,
+    halt: "Lugano",
+    kategorie: "kultur", stunden: 4, schwierigkeit: null,
+    saison: ALLE, regen: false,
+    beschreibung: "Piazza della Riforma, Seepromenade und Parco Ciani, mit der Bahn auf den Monte Brè oder San Salvatore."
+  },
+  {
+    name: "Locarno und Ascona", ort: "Locarno TI", lat: 46.1692, lng: 8.7950,
+    halt: "Locarno",
+    kategorie: "kultur", stunden: 4, schwierigkeit: null,
+    saison: ALLE, regen: false,
+    beschreibung: "Piazza Grande und Madonna del Sasso über der Stadt, danach an die Seepromenade von Ascona."
   }
 ];
