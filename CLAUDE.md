@@ -16,7 +16,7 @@ Private Webseite von Aladin Kermo (für ihn und Freunde): interaktive 3D-Karte d
 - Aladin programmiert nicht selbst: Erklärungen einfach halten, Deutsch (Schweiz, «ss» statt «ß»).
 
 ## Offen
-- 27 Ausflüge aus Aladins Liste plus 23 bekannte Städte/Orte eingetragen (16.12.2026), noch ohne Reel-Links. Offen: «Bunti Bäum» (Klausenpass-Tour) nicht gefunden.
+- 27 Ausflüge aus Aladins Liste plus 23 bekannte Städte/Orte eingetragen (16.12.2026), noch ohne Reel-Links.
 
 ## Allgemeine Regeln (zusätzlich)
 
