@@ -16,7 +16,7 @@ Private Webseite von Aladin Kermo (für ihn und Freunde): interaktive 3D-Karte d
 - Aladin programmiert nicht selbst: Erklärungen einfach halten, Deutsch (Schweiz, «ss» statt «ß»).
 
 ## Offen
-- Die 8 Einträge sind noch Platzhalter (`beispiel: true`) – der Nutzer liefert die echten Ausflüge aus seinen Reels später (22.11.2026).
+- 27 echte Ausflüge aus Aladins Liste eingetragen (16.12.2026), noch ohne Reel-Links. Rückfragen offen: «Griesslisee» und «Bunti Bäum» (Klausenpass-Tour) sowie ob mit «Eiger glacier» der Eiger Trail gemeint ist.
 
 ## Allgemeine Regeln (zusätzlich)
 

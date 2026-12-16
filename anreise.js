@@ -1,65 +1,265 @@
-// Automatisch erzeugt von tools/anreise.mjs am 2026-11-21. Nicht von Hand ändern.
+// Automatisch erzeugt von tools/anreise.mjs am 2026-12-16. Nicht von Hand ändern.
 // Minuten pro Startort: auto (inkl. 5 min Parkplatz), oev (Samstag 08:00, inkl. Fussweg ab Haltestelle).
 window.ANREISE = {
-  "Seealpsee": {
+  "Mürren": {
     "geroldswil": {
-      "auto": 100,
-      "oev": 145
+      "auto": 130,
+      "oev": 205
     },
     "portein": {
-      "auto": 105,
-      "oev": 215
+      "auto": 215,
+      "oev": 315
     },
-    "halt": "Wasserauen"
+    "halt": "Mürren BLM"
+  },
+  "Gimmelwald bis Stechelberg mit Tanzbödeli": {
+    "geroldswil": {
+      "auto": 130,
+      "oev": 220
+    },
+    "portein": {
+      "auto": 215,
+      "oev": 335
+    },
+    "halt": "Gimmelwald (Schilthornbahn)"
+  },
+  "Kleine Scheidegg": {
+    "geroldswil": {
+      "auto": 120,
+      "oev": 220
+    },
+    "portein": {
+      "auto": 205,
+      "oev": 330
+    },
+    "halt": "Kleine Scheidegg"
+  },
+  "Eigergletscher": {
+    "geroldswil": {
+      "auto": 130,
+      "oev": 210
+    },
+    "portein": {
+      "auto": 215,
+      "oev": 320
+    },
+    "halt": "Eigergletscher"
+  },
+  "Bachalpsee": {
+    "geroldswil": {
+      "auto": 130,
+      "oev": 190
+    },
+    "portein": {
+      "auto": 215,
+      "oev": 300
+    },
+    "halt": "Grindelwald"
+  },
+  "Gletscherschlucht Rosenlaui": {
+    "geroldswil": {
+      "auto": 120,
+      "oev": null
+    },
+    "portein": {
+      "auto": 200,
+      "oev": null
+    },
+    "halt": "Rosenlaui, Gletscherschlucht"
   },
   "Oeschinensee": {
     "geroldswil": {
-      "auto": 135,
-      "oev": 155
+      "auto": 130,
+      "oev": 160
     },
     "portein": {
-      "auto": 245,
-      "oev": 270
+      "auto": 240,
+      "oev": 275
     },
     "halt": "Kandersteg"
   },
-  "Creux du Van": {
+  "Blausee": {
     "geroldswil": {
-      "auto": 130,
-      "oev": 150
+      "auto": 125,
+      "oev": 160
     },
     "portein": {
-      "auto": 250,
-      "oev": 295
+      "auto": 235,
+      "oev": 275
     },
-    "halt": "Noiraigue"
+    "halt": "Blausee BE"
   },
-  "Caumasee": {
+  "Gelmerbahn": {
     "geroldswil": {
       "auto": 120,
+      "oev": null
+    },
+    "portein": {
+      "auto": 165,
+      "oev": null
+    },
+    "halt": "Handegg"
+  },
+  "Lungerersee": {
+    "geroldswil": {
+      "auto": 80,
+      "oev": 140
+    },
+    "portein": {
+      "auto": 165,
+      "oev": 280
+    },
+    "halt": "Lungern"
+  },
+  "Stoos-Gratwanderung": {
+    "geroldswil": {
+      "auto": 60,
+      "oev": 140
+    },
+    "portein": {
+      "auto": 130,
+      "oev": 255
+    },
+    "halt": "Stoos(Sesselbahn Fronalpstock)"
+  },
+  "Rigi": {
+    "geroldswil": {
+      "auto": 65,
+      "oev": 120
+    },
+    "portein": {
+      "auto": 150,
+      "oev": 265
+    },
+    "halt": "Rigi Kulm"
+  },
+  "Surenenpass": {
+    "geroldswil": {
+      "auto": 85,
+      "oev": 140
+    },
+    "portein": {
+      "auto": 175,
+      "oev": 255
+    },
+    "halt": "Engelberg"
+  },
+  "Seerenbachfälle": {
+    "geroldswil": {
+      "auto": 70,
+      "oev": 100
+    },
+    "portein": {
+      "auto": 85,
+      "oev": 120
+    },
+    "halt": "Weesen, See"
+  },
+  "Linthschlucht": {
+    "geroldswil": {
+      "auto": 100,
+      "oev": null
+    },
+    "portein": {
+      "auto": 120,
+      "oev": null
+    },
+    "halt": "Linthal, Bergli",
+    "fuss": 78
+  },
+  "Schreyenbachfall": {
+    "geroldswil": {
+      "auto": 100,
+      "oev": null
+    },
+    "portein": {
+      "auto": 120,
+      "oev": null
+    },
+    "halt": "Linthal, Bergli",
+    "fuss": 48
+  },
+  "Klausenpass: Berglistüber bis Stäubifall": {
+    "geroldswil": {
+      "auto": 100,
+      "oev": 130
+    },
+    "portein": {
+      "auto": 135,
       "oev": 155
+    },
+    "halt": "Linthal"
+  },
+  "Saxer Lücke": {
+    "geroldswil": {
+      "auto": 95,
+      "oev": 160
+    },
+    "portein": {
+      "auto": 95,
+      "oev": 215
+    },
+    "halt": "Brülisau (Kastenbahn)"
+  },
+  "Fälensee": {
+    "geroldswil": {
+      "auto": 95,
+      "oev": 160
+    },
+    "portein": {
+      "auto": 95,
+      "oev": 215
+    },
+    "halt": "Brülisau (Kastenbahn)"
+  },
+  "Hoher Kasten": {
+    "geroldswil": {
+      "auto": 95,
+      "oev": 160
+    },
+    "portein": {
+      "auto": 95,
+      "oev": 215
+    },
+    "halt": "Brülisau (Kastenbahn)"
+  },
+  "Landwasserviadukt": {
+    "geroldswil": {
+      "auto": 140,
+      "oev": 175
+    },
+    "portein": {
+      "auto": 40,
+      "oev": 50
+    },
+    "halt": "Filisur"
+  },
+  "Il Spir": {
+    "geroldswil": {
+      "auto": 120,
+      "oev": 180
     },
     "portein": {
       "auto": 45,
-      "oev": 90
+      "oev": 145
     },
-    "halt": "Flims Waldhaus, Caumasee"
+    "halt": "Flims Dorf, Conn"
   },
-  "Rheinfall": {
+  "Muzeum Susch": {
     "geroldswil": {
-      "auto": 55,
-      "oev": 85
+      "auto": 160,
+      "oev": 175
     },
     "portein": {
-      "auto": 155,
-      "oev": 200
+      "auto": 95,
+      "oev": 170
     },
-    "halt": "Neuhausen Rheinfall"
+    "halt": "Susch"
   },
   "Aletschgletscher": {
     "geroldswil": {
       "auto": 175,
-      "oev": 190
+      "oev": 195
     },
     "portein": {
       "auto": 190,
@@ -67,26 +267,37 @@ window.ANREISE = {
     },
     "halt": "Riederalp Mitte"
   },
-  "Trümmelbachfälle": {
+  "Parco Scherrer": {
     "geroldswil": {
-      "auto": 125,
-      "oev": 175
+      "auto": 175,
+      "oev": 200
     },
     "portein": {
-      "auto": 210,
+      "auto": 125,
+      "oev": 180
+    },
+    "halt": "Morcote, Vedo"
+  },
+  "Gorges de l'Areuse": {
+    "geroldswil": {
+      "auto": 130,
+      "oev": 145
+    },
+    "portein": {
+      "auto": 245,
       "oev": 290
     },
-    "halt": "Lauterbrunnen"
+    "halt": "Champ-du-Moulin"
   },
-  "Verkehrshaus": {
+  "Villa Patumbah": {
     "geroldswil": {
-      "auto": 55,
-      "oev": 95
+      "auto": 30,
+      "oev": 50
     },
     "portein": {
-      "auto": 140,
-      "oev": 210
+      "auto": 120,
+      "oev": 155
     },
-    "halt": "Luzern Verkehrshaus"
+    "halt": "Zürich, Altenhofstrasse"
   }
 };
